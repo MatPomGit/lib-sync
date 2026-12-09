@@ -13,3 +13,7 @@ Porównać roboczy model afiniczny ADHD-P05 i reużyć sprawdzone elementy, zami
 ## Kryterium odbioru
 
 Zapisać dokładne rewizje, polecenie i zakres faktycznie wykonanego testu. Walidacja sprzętu, zgoda na badanie i wydanie pozostają odrębnymi bramkami, jeśli dotyczą zadania.
+
+## Pierwszy przepływ w kodzie
+
+Mapowanie afiniczne między wskazanymi domenami z dwoma osobnymi punktami kalibracji. Znacznik źródłowy jest zachowany. W jednym segmencie dopuszczane są wyłącznie rosnące indeksy i niemalejące czasy. Luki indeksów są raportowane, a odczyt poza kalibracją odrzucany. Szczegóły uruchomienia: [README.md](README.md). Wpięcie do odbiorcy pozostaje oddzielnym krokiem.
